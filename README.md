@@ -1,6 +1,7 @@
-## Hey, I'm Mahek — I turn curiosity into code 🛠️
+## Hey, I'm Mahek Gelra
 
 🎓 B.Tech grad in AI & Data Science, still building things nobody assigned me
+
 📫 Reach me: mahekgelra@gmail.com 
 
 💻 Tech Stack
