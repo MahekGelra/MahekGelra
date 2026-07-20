@@ -1,16 +1,20 @@
-## Hi there 👋
+Hey, I'm Mahek — I turn curiosity into code 🛠️
 
-<!--
-**MahekGelra/MahekGelra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech grad in AI & Data Science, still building things nobody assigned me
+📫 Reach me: mahekgelra@gmail.com 
 
-Here are some ideas to get you started:
+💻 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Languages: Python, SQL
+
+Generative AI & LLM: LangChain, RAG Pipelines, FAISS, LlamaParse, Groq, Gemini
+
+Backend & APIs: FastAPI
+
+Data & Analytics: DuckDB, Tableau, Pandas, Plotly
+
+ML & NLP: sentence-transformers, TF-IDF, cosine similarity
+
+Deployment: Streamlit Cloud
+
+Developer Tools: Git, GitHub, VS Code
